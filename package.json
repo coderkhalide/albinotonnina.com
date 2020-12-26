@@ -9,8 +9,8 @@
     "url": "http://www.albinotonnina.com"
   },
   "scripts": {
-    "dev": "webpack-dev-server --mode development",
-    "build": "webpack --mode production",
+    "dev": "node init && webpack-dev-server --mode development",
+    "build": "node init && webpack --mode production",
     "analyze": "webpack --mode production --analyze",
     "test": "jest"
   },
@@ -22,7 +22,8 @@
     "scroll": "^3.0.1",
     "scroll-doc": "^0.2.1",
     "style-object-to-css-string": "^1.0.1",
-    "svg-filter": "^1.2.1"
+    "svg-filter": "^1.2.1",
+    "web-vitals": "^1.0.1"
   },
   "repository": {
     "type": "git",
